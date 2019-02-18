@@ -2,11 +2,20 @@
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html
 
 ## Watch changes
-Watch for dconf changes `dconf watch /`
+Watch for dconf changes
+```
+dconf watch /
+```
 
-Watch file changes `inotifywait -e modify -e close_write -e move -e create -e delete -m -r <path>`
+Watch file changes
+```
+inotifywait -e modify -e close_write -e move -e create -e delete -m -r <path>
+```
 
-Watch files changes and access `inotifywait -m -r <path>`
+Watch files changes and access
+```
+inotifywait -m -r <path>
+```
 
 ## ZSH keybinding functions
 List of the default functions available to use for keybinding http://zsh.sourceforge.net/Doc/Release/Editor-Functions-Index.html
