@@ -17,6 +17,11 @@ Watch files changes and access
 inotifywait -m -r <path>
 ```
 
+## XDG spec
+- https://wiki.archlinux.org/index.php/XDG_Base_Directory
+- https://wiki.gnome.org/Initiatives/GnomeGoals/XDGConfigFolders
+- https://github.com/ayekat/dotfiles/blob/master/pam_environment
+
 ## ZSH keybinding functions
 List of the default functions available to use for keybinding http://zsh.sourceforge.net/Doc/Release/Editor-Functions-Index.html
 
