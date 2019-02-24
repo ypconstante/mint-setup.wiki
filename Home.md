@@ -1,6 +1,12 @@
 ## Bash conditions manual
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html
 
+## Git
+Pull branch without `checkout`
+```
+git fetch && git update-ref refs/heads/<branch> refs/remotes/origin/<branch>
+```
+
 ## Watch changes
 Watch for dconf changes
 ```
