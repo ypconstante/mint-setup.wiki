@@ -2,23 +2,29 @@
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html
 
 ## Git
-Pull branch without `checkout`
+### Create ssh key
+- `ssh-keygen -t ed25519 -C "$(git config --global user.email)"`
+- `xclip -selection clipboard -in <file>.pub`
+- Add key to git host
+- Test with `ssh -T git@<git-host>`
+
+### Pull branch without `checkout`
 ```
 git fetch && git update-ref refs/heads/<branch> refs/remotes/origin/<branch>
 ```
 
 ## Watch changes
-Watch for dconf changes
+### Watch for dconf changes
 ```
 dconf watch /
 ```
 
-Watch file changes
+### Watch file changes
 ```
 inotifywait -e modify -e close_write -e move -e create -e delete -m -r <path>
 ```
 
-Watch files changes and access
+### Watch files changes and access
 ```
 inotifywait -m -r <path>
 ```
