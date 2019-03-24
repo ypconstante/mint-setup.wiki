@@ -3,7 +3,7 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html
 
 ## Git
 ### Create ssh key
-- `ssh-keygen -t ed25519 -C "$(git config user.email)"`
+- `ssh-keygen -t ed25519`
 - `xclip -selection clipboard -in <file>.pub`
 - Add key to git host
 - Test with `ssh -T git@<git-host>`
